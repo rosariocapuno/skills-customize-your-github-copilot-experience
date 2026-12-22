@@ -58,6 +58,13 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "fastapi-rest-apis",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Create a REST API for a book catalog using FastAPI",
+      "path": "assignments/fastapi-rest-apis",
+      "dueDate": "2026-12-29"
     }
   ]
 }
