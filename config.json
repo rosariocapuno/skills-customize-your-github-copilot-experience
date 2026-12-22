@@ -65,6 +65,13 @@
       "description": "Create a REST API for a book catalog using FastAPI",
       "path": "assignments/fastapi-rest-apis",
       "dueDate": "2026-12-29"
+    },
+    {
+      "id": "testing-with-pytest",
+      "title": "Testing Python Programs with pytest",
+      "description": "Write automated tests for Python functions and FastAPI endpoints using pytest",
+      "path": "assignments/testing-with-pytest",
+      "dueDate": "2026-12-29"
     }
   ]
 }
